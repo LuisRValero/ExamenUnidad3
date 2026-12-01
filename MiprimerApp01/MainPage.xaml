@@ -9,18 +9,36 @@
             <Label Text ="Pide tu pizza" FontSize ="26"
                      HorizontalOptions="Center" />
                      <Label Text ="Tamaño:" FontAttributes="Bold" />
-                     <RadioButton x:Name="rbdChica" Content="Chica" GroupName="Tamaño" />
-                     <RadioButton x:Name="rbdMediana" Content="Mediana" GroupName="Tamaño" />
-                     <RadioButton x:Name="rbdGrande" Content="Grande" GroupName="Tamaño" />
+                     <RadioButton x:Name="rdbPequena" Content="Chica" GroupName="Tamaño" />
+                     <RadioButton x:Name="rdbMediana" Content="Mediana" GroupName="Tamaño" />
+                     <RadioButton x:Name="rdbGrande" Content="Grande" GroupName="Tamaño" />
                      <Label Text ="Ingredientes:" FontAttributes="Bold" />
                      <HorizontalStackLayout>
-                        <CheckBox x:Name="chkJamon" Content="Jamón" />
+                        <CheckBox x:Name="chkJamon"/>
                         <Label Text="Jamón" VerticalOptions="Center" />
-                        <CheckBox x:Name="chkPepperoni" Content="Pepperoni" />
-                        <CheckBox x:Name="chkPimientos" Content="Pimientos" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout>
+                        <CheckBox x:Name="chkPepperoni"/>
+                        <Label Text="Pepperoni" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout>
+                        <CheckBox x:Name="chkPimientos"/>
                         <Label Text="Pimientos" VerticalOptions="Center" />
                      </HorizontalStackLayout>
-
+                     <HorizontalStackLayout>
+                        <CheckBox x:Name="chkChampinones"/>
+                        <Label Text="Champinones" VerticalOptions="Center" />
+                     </HorizontalStackLayout>
+                     <Picker x:Name="pckBebida" Title="Bebida">
+                        <Picker.ItemsSource>
+                            <x:Array Type="{x:Type x:String}">
+                                <x:String>Restaurante</x:String>
+                                <x:String>A Domicilio</x:String>
+                            </x:Array>
+                        </Picker.ItemsSource>
+                     </Picker>
+                     <Button Text="Ordenar" Clicked="btnPedir_Clicked" />
+                     <Label x:Name="lblResumen" Text="" FontSize="20" TextColor="Green" HorizontalOptions="Center" />
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

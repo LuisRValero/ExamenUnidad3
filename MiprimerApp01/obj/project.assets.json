@@ -30478,8 +30478,7 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\luisv\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\luisv\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
@@ -30491,12 +30490,8 @@
       "outputPath": "C:\\Users\\luisv\\OneDrive\\Documentos\\Trabajos Topicos\\MiprimerApp01\\MiprimerApp01\\obj\\",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
         "C:\\Users\\luisv\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
