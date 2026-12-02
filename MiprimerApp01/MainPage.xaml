@@ -30,6 +30,7 @@
                         <Label Text="Champinones" VerticalOptions="Center" />
                      </HorizontalStackLayout>
                      </VerticalStackLayout>
+                     
                       <VerticalStackLayout Grid.Column="1">
                     <HorizontalStackLayout>
                         <CheckBox x:Name="chkPina" />
