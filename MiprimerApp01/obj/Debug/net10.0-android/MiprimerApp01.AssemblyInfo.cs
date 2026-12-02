@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiprimerApp01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+91645fa95f87c87311cac34d3cc2d909e6e56c87")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+2af0d67a02c7f997e693c469d1810837928d39aa")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiprimerApp01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiprimerApp01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
