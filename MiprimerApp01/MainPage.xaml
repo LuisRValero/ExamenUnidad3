@@ -8,6 +8,7 @@
         <VerticalStackLayout Padding="20" Spacing="10">
             <Label Text ="Pide tu pizza" FontSize ="26"
                      HorizontalOptions="Center" />
+                     <Entry x:Name="entNombre" Placeholder="Tu nombre" />
                      <Label Text ="Tamaño:" FontAttributes="Bold" />
                      <RadioButton x:Name="rdbPequena" Content="Chica" GroupName="Tamaño" />
                      <RadioButton x:Name="rdbMediana" Content="Mediana" GroupName="Tamaño" />
@@ -25,7 +26,21 @@
                         <CheckBox x:Name="chkChampinones"/>
                         <Label Text="Champinones" VerticalOptions="Center" />
                      </HorizontalStackLayout>
-                     <Picker x:Name="pckBebida" Title="Bebida">
+                      <VerticalStackLayout Grid.Column="1">
+                    <HorizontalStackLayout>
+                        <CheckBox x:Name="chkPina" />
+                        <Label Text="Piña" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout>
+                        <CheckBox x:Name="chkCebolla" />
+                        <Label Text="Cebolla" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout>
+                        <CheckBox x:Name="chkTocino" />
+                        <Label Text="Tocino" VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+                     <Picker x:Name="pckEntrega" Title="Tipo de entrega">
                         <Picker.ItemsSource>
                             <x:Array Type="{x:Type x:String}">
                                 <x:String>Restaurante</x:String>

@@ -11,6 +11,13 @@ public partial class MainPage : ContentPage
 
 		private void OnOrdenar(Object sender, EventArgs e)
 		{
+				string nombre = entNombre.Text;
+			if (string.IsNullOrWhiteSpace(nombre))
+			{
+				lblResumen.Text = "Escribe tu nombre";
+				return;
+			}
+
 			string tamano = "Mediana";
 			int total = 20;
 
@@ -37,10 +44,16 @@ public partial class MainPage : ContentPage
 				extras.Add("Pepperoni");
 			if (chkChampinones.IsChecked)
 				extras.Add("Champinones");
+			 if (chkPina.IsChecked)
+				extras.Add("Piña");
+			if (chkCebolla.IsChecked)
+				extras.Add("Cebolla");
+			if (chkTocino.IsChecked)
+				extras.Add("Tocino");
 
 			total += extras.Count * 10;
 
-			lblResumen.Text = $"Orden: {tamano} con {string.Join(", ", extras)}\nTotal: ${total}";	
+			lblResumen.Text = $"Cliente: {nombre}\nOrden: {tamano} con {string.Join(", ", extras)}\nTotal: ${total}";
 		}
 	}
 
