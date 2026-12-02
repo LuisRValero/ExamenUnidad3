@@ -37,7 +37,7 @@
                             </x:Array>
                         </Picker.ItemsSource>
                      </Picker>
-                     <Button Text="Ordenar" Clicked="btnPedir_Clicked" />
+                     <Button Text="Ordenar" Clicked="OnOrdenar" />
                      <Label x:Name="lblResumen" Text="" FontSize="20" TextColor="Green" HorizontalOptions="Center" />
         </VerticalStackLayout>
     </ScrollView>
