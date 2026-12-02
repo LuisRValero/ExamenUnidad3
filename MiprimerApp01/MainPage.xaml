@@ -15,6 +15,7 @@
                      <RadioButton x:Name="rdbGrande" Content="Grande" GroupName="Tamaño" />
                      <Label Text ="Ingredientes:" FontAttributes="Bold" />
 
+            <Grid ColumnDefinitions="*,*">
                      <VerticalStackLayout Grid.Column="0">
                      <HorizontalStackLayout>
                         <CheckBox x:Name="chkJamon"/>
@@ -43,6 +44,7 @@
                         <Label Text="Tocino" VerticalOptions="Center" />
                     </HorizontalStackLayout>
                 </VerticalStackLayout>
+            </Grid>
                      <Picker x:Name="pckEntrega" Title="Tipo de entrega">
                         <Picker.ItemsSource>
                             <x:Array Type="{x:Type x:String}">
