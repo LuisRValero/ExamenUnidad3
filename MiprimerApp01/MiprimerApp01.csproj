@@ -12,10 +12,10 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 
 		<!-- Display name -->
-		<ApplicationTitle>MiprimerApp01</ApplicationTitle>
+		<ApplicationTitle>Pizza</ApplicationTitle>
 
 		<!-- App Identifier -->
-		<ApplicationId>com.companyname.miprimerapp01</ApplicationId>
+		<ApplicationId>com.companyname.pizza</ApplicationId>
 		<ApplicationIdGuid>4962c951-31e7-4f18-b610-8ca504c7cb67</ApplicationIdGuid>
 
 		<!-- Versions -->
