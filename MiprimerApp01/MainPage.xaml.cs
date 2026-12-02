@@ -55,5 +55,24 @@ public partial class MainPage : ContentPage
 
 			lblResumen.Text = $"Cliente: {nombre}\nOrden: {tamano} con {string.Join(", ", extras)}\nTotal: ${total}";
 		}
+		private void OnReiniciar(Object sender, EventArgs e)
+		{
+			entNombre.Text = string.Empty;
+
+			rdbPequena.IsChecked = false;
+			rdbMediana.IsChecked = false;
+			rdbGrande.IsChecked = false;
+
+			chkJamon.IsChecked = false;
+			chkPepperoni.IsChecked = false;
+			chkChampinones.IsChecked = false;
+			chkPina.IsChecked = false;
+			chkCebolla.IsChecked = false;
+			chkTocino.IsChecked = false;
+
+			pckEntrega.SelectedIndex = -1;
+
+			lblResumen.Text = string.Empty;
+		}
 	}
 

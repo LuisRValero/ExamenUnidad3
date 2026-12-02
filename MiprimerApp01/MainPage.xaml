@@ -14,6 +14,8 @@
                      <RadioButton x:Name="rdbMediana" Content="Mediana" GroupName="Tamaño" />
                      <RadioButton x:Name="rdbGrande" Content="Grande" GroupName="Tamaño" />
                      <Label Text ="Ingredientes:" FontAttributes="Bold" />
+
+                     <VerticalStackLayout Grid.Column="0">
                      <HorizontalStackLayout>
                         <CheckBox x:Name="chkJamon"/>
                         <Label Text="Jamón" VerticalOptions="Center" />
@@ -26,6 +28,7 @@
                         <CheckBox x:Name="chkChampinones"/>
                         <Label Text="Champinones" VerticalOptions="Center" />
                      </HorizontalStackLayout>
+                     </VerticalStackLayout>
                       <VerticalStackLayout Grid.Column="1">
                     <HorizontalStackLayout>
                         <CheckBox x:Name="chkPina" />
@@ -49,6 +52,7 @@
                         </Picker.ItemsSource>
                      </Picker>
                      <Button Text="Ordenar" Clicked="OnOrdenar" />
+                     <Button Text="Reiniciar" Clicked="OnReiniciar" />
                      <Label x:Name="lblResumen" Text="" FontSize="20" TextColor="Green" HorizontalOptions="Center" />
         </VerticalStackLayout>
     </ScrollView>
