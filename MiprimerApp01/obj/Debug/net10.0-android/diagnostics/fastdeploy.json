@@ -11,7 +11,7 @@
     "deploy.result": "Success",
     "deploy.supports.fastdev": "True",
     "deploy.systemapp": "False",
-    "deploy.duration.ms": "20948",
+    "deploy.duration.ms": "20032",
     "pii.deploy.error": "",
     "pii.deploy.file": ""
   }

@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="MiprimerApp01" mvid="5d1ce040020b4a5fb332d2c5c6b928b5">
+<api type="debug" assembly-name="MiprimerApp01" mvid="42ee70ee9f58405e80b3c2528ecd0490">
   <java-to-managed>
     <entry java-name="crc643a4237907d5240c9/MainActivity" managed-name="MiprimerApp01.MainActivity, MiprimerApp01" managed-type-token-id="33554441" />
     <entry java-name="crc643a4237907d5240c9/MainApplication" managed-name="MiprimerApp01.MainApplication, MiprimerApp01" managed-type-token-id="33554442" />

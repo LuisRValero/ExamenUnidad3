@@ -21,10 +21,6 @@
                         <CheckBox x:Name="chkPepperoni"/>
                         <Label Text="Pepperoni" VerticalOptions="Center" />
                     </HorizontalStackLayout>
-                    <HorizontalStackLayout>
-                        <CheckBox x:Name="chkPimientos"/>
-                        <Label Text="Pimientos" VerticalOptions="Center" />
-                     </HorizontalStackLayout>
                      <HorizontalStackLayout>
                         <CheckBox x:Name="chkChampinones"/>
                         <Label Text="Champinones" VerticalOptions="Center" />
