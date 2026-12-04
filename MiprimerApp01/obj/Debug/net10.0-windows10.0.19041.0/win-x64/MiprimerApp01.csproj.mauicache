@@ -1,0 +1,6 @@
+ProjectPath=C:\Users\luisv\OneDrive\Documentos\Trabajos Topicos\MiprimerApp01\MiprimerApp01\MiprimerApp01.csproj
+TargetFramework=net10.0-windows10.0.19041.0
+Configuration=Debug
+RuntimeIdentifier=win-x64
+MauiWorkloadVersion=10.0.110
+DebugSymbols=true
