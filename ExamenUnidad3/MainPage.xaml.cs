@@ -18,7 +18,7 @@ public partial class MainPage : ContentPage
 		}
 		else
 		{
-			lblResultado.Text = $"¡Hola, {nombre}!";
+			lblResultado.Text = $"Hola, {nombre}";
 		}
 	}
 }

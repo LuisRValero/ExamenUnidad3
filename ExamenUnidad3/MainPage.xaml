@@ -5,7 +5,7 @@
 
         <VerticalStackLayout Padding=" 30" Spacing="20" VerticalOptions="Center">
 
-            <Label Text="Examen Unidad 3"
+            <Label Text="Mi primera app"
                 FontSize="28"
                 HorizontalOptions="Center" />
 
