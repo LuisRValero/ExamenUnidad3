@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ExamenUnidad3.MainPage">
+
+        <VerticalStackLayout Padding=" 30" Spacing="20" VerticalOptions="Center">
+
+            <Label Text="Examen Unidad 3"
+                FontSize="28"
+                HorizontalOptions="Center" />
+
+            <Entry x:Name="entNombre"
+                Placeholder="Escribe tu nombre"/>
+
+            <Button Text="Saludar"
+                Clicked="OnSaludarClicked"/>
+
+            <Label x:Name="lblResultado"
+                FontSize="22"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>   
+</ContentPage>
